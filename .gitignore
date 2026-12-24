@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.zip
+*.epub
+*.json
+*.csv
+*.jpg
+*.png
+*.pdf
+.env
+.venv/
+private/

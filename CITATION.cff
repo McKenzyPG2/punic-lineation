@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the software version used and the accompanying paper when available."
+title: "Dividing the Dedication — opening-pair audit"
+type: software
+authors:
+  - family-names: Golubev
+    given-names: Pavel
+version: "0.1.0-dev"
